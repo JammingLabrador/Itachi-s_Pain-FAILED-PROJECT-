@@ -1,0 +1,132 @@
+[
+  {
+    "ticket_details": [
+      4,
+      "New Angeles",
+      "Aerial 87T",
+      83,
+      "Telstra",
+      "78B",
+      "1785905023"
+    ],
+    "ticket_price": 64.7,
+    "is_stellar": true
+  },
+  {
+    "ticket_details": [
+      1,
+      "Sin City",
+      "Dam Town",
+      178,
+      "Michael Bay's",
+      "46F",
+      "1785267523"
+    ],
+    "ticket_price": 67.3,
+    "is_stellar": true
+  },
+  {
+    "ticket_details": [
+      9,
+      "Dam Town",
+      "New Angeles",
+      165,
+      "Rocket Bus",
+      "61C",
+      "1784419013"
+    ],
+    "ticket_price": 72.8,
+    "is_stellar": true
+  },
+  {
+    "ticket_details": [
+      6,
+      "MollyMart",
+      "Sin City",
+      43,
+      "Rocket Bus",
+      "89C",
+      "1784501618"
+    ],
+    "ticket_price": 75.6,
+    "is_stellar": false
+  },
+  {
+    "ticket_details": [
+      5,
+      "Dam Town",
+      "Mariana Mega-slum(MMS)",
+      144,
+      "Emiratis",
+      "49C",
+      "1784473914"
+    ],
+    "ticket_price": 78.9,
+    "is_stellar": false
+  },
+  {
+    "ticket_details": [
+      7,
+      "New Angeles",
+      "Mariana Mega-slum(MMS)",
+      112,
+      "Telstra",
+      "88C",
+      "1784937996"
+    ],
+    "ticket_price": 80.1,
+    "is_stellar": false
+  },
+  {
+    "ticket_details": [
+      3,
+      "Mariana Mega-slum(MMS)",
+      "Dam Town",
+      66,
+      "Emiratis",
+      "61B",
+      "1784060211"
+    ],
+    "ticket_price": 82.1,
+    "is_stellar": false
+  },
+  {
+    "ticket_details": [
+      2,
+      "Aerial 87T",
+      "Mariana Mega-slum(MMS)",
+      76,
+      "Rocket Bus",
+      "25C",
+      "1783947392"
+    ],
+    "ticket_price": 88.4,
+    "is_stellar": false
+  },
+  {
+    "ticket_details": [
+      8,
+      "New Angeles",
+      "Aerial 87T",
+      109,
+      "Telstra",
+      "83E",
+      "1783489638"
+    ],
+    "ticket_price": 92.7,
+    "is_stellar": false
+  },
+  {
+    "ticket_details": [
+      10,
+      "Sin City",
+      "MollyMart",
+      164,
+      "Telstra",
+      "73A",
+      "1782591856"
+    ],
+    "ticket_price": 102.4,
+    "is_stellar": false
+  }
+]
